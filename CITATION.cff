@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "exact-bounds-detector-updates: programs and stored decisions of the study Exact bounds for judging updates of clinical event detectors from a partial expert rating"
+type: software
+authors:
+  - family-names: "Nashaat Gamil"
+    given-names: "Doaa Y."
+    affiliation: "Biomedical Engineering Department, Faculty of Engineering, Capital University (Formerly Helwan University), Cairo, Egypt"
+version: "1.0.0"
+date-released: "2026-12-29"
+doi: "10.5281/zenodo.25760191"
+license: MIT
+repository-code: "https://github.com/Gameel2026/exact-bounds-detector-updates"

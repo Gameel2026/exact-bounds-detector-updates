@@ -1,0 +1,256 @@
+group,pair,old,new,full rating,exact bounds,shared output inferred,shared output trusted
+new,344,LakeMoorman,LakeMoorman | gap 180,160.1139,0.3314,0.3306,0.4005
+new,359,LakeMoorman | shortest 150,LakeMoorman,167.0636,4.3071,1.3688,1.2927
+new,287,Lian 32,Lian 64,164.8042,177.1998,28.6762,28.3241
+new,352,LakeMoorman,LakeMoorman | shortest 60,149.2537,48.3339,33.4991,38.003
+earlier against new,459,v2.1,Sarkar,154.8711,2.6847,1.5021,1.5021
+new,405,Lian | time 1.10,Lian,146.7085,102.4965,18.3464,20.6714
+new,338,Sarkar,Sarkar | time 1.25,142.2803,0.3896,0.3896,0.3896
+new,419,Zhou | gap 600,Zhou,153.1425,0.0675,0.0675,0.0675
+new,280,Zhou,LakeMoorman,161.2257,10.4036,7.1483,7.4484
+earlier against new,462,Sarkar,ArNet2,122.6305,34.999,17.0193,17.0193
+new,283,Lian,Lian 32,167.3441,7.0333,3.5141,4.0101
+earlier against new,491,v1.1,Zhou,166.8937,1.478,0.7878,0.7722
+new,343,LakeMoorman | gap 120,LakeMoorman,153.908,0.0507,0.0507,0.0399
+new,289,TatenoGlass | gap 90,TatenoGlass,141.2165,0.5328,0.6526,0.9826
+new,408,Zhou,Zhou | gap 90,153.1662,1.9622,2.2972,2.2972
+new,418,Zhou,Zhou | gap 600,159.9486,0.4929,0.5618,0.5618
+new,348,LakeMoorman,LakeMoorman | gap 300,164.0829,0.4076,0.4017,0.4382
+new,329,Sarkar | shortest 150,Sarkar,148.3441,0.6778,0.6639,0.6639
+earlier against new,460,Sarkar,v2.2,156.1718,36.6675,10.1816,9.8835
+earlier against new,500,Zhou,ArNetECG,166.8728,33.8118,23.3708,23.2896
+new,425,Zhou | shortest 120,Zhou,149.4974,2.8148,0.9641,0.9641
+new,337,Sarkar | time 1.10,Sarkar,148.5762,44.8623,23.4618,12.983
+earlier against new,471,v2.1,LakeMoorman,151.1682,0.855,0.4036,0.4036
+new,321,TatenoGlass | time 1.25,TatenoGlass,152.2753,131.5238,60.6109,60.8802
+new,313,TatenoGlass | shortest 300,TatenoGlass,158.6153,12.7299,1.7753,1.8163
+new,390,Lian,Lian | shortest 120,150.9603,21.1432,10.1335,10.3139
+new,276,Lian,LakeMoorman,148.6929,1.7962,1.1205,1.2203
+new,306,TatenoGlass,TatenoGlass | shortest 150,152.5749,17.8503,11.2439,11.3385
+earlier against new,466,LakeMoorman,v1.1,144.1597,76.9347,71.8538,71.263
+earlier against new,448,TatenoGlass,v2.2,150.5813,37.5158,29.1681,29.1273
+new,303,TatenoGlass | shortest 90,TatenoGlass,143.0007,15.3212,3.4123,3.1465
+earlier against new,469,v2.0,LakeMoorman,152.1107,0.3122,0.3491,0.3491
+new,385,Lian | gap 600,Lian,156.7223,0.9674,0.9712,0.9127
+earlier against new,467,v1.1,LakeMoorman,153.1305,0.3953,0.3432,0.3432
+earlier against new,449,v2.2,TatenoGlass,155.6047,4.7144,1.4677,1.5167
+earlier against new,489,ArNetECG,Lian,159.9293,11.6142,7.3663,7.3663
+new,361,LakeMoorman | shortest 180,LakeMoorman,146.5751,5.6727,0.542,0.5293
+new,298,TatenoGlass,TatenoGlass | gap 600,145.7959,0.5259,0.5385,0.5385
+earlier against new,492,Zhou,v2.0,151.1313,25.3148,11.4569,11.4429
+earlier against new,463,ArNet2,Sarkar,158.1018,4.7142,4.7809,4.7809
+earlier against new,496,Zhou,v2.2,155.8589,18.0184,13.0998,13.0812
+new,326,Sarkar,Sarkar | gap 600,150.5684,0.7609,0.7075,0.7075
+new,267,Sarkar,LakeMoorman,154.3882,0.8826,0.4069,0.4009
+new,316,TatenoGlass,TatenoGlass | time 0.90,154.975,97.5172,37.1816,43.8962
+earlier against new,472,LakeMoorman,v2.2,158.1684,82.7434,74.5722,74.1953
+new,369,LakeMoorman | time 0.90,LakeMoorman,154.7984,5.2179,5.3774,10.6714
+new,440,Zhou,Zhou | time 1.25,150.7344,0.437,0.4387,0.4387
+new,305,TatenoGlass | shortest 120,TatenoGlass,157.9363,16.5568,3.4734,3.4214
+earlier against new,482,Lian,v2.1,144.5482,45.792,24.2823,23.4866
+earlier against new,444,TatenoGlass,v2.0,148.0024,40.7415,28.4087,27.9786
+earlier against new,474,LakeMoorman,ArNet2,154.1986,109.9014,89.1281,89.8451
+new,362,LakeMoorman,LakeMoorman | shortest 240,151.5161,11.208,8.3804,8.355
+new,397,Lian | shortest 240,Lian,146.7379,0.8045,0.8451,0.8451
+new,282,Lian,Lian 64,163.5639,16.6352,7.2281,6.8889
+new,265,TatenoGlass,Zhou,157.251,8.3918,9.205,9.4661
+new,363,LakeMoorman | shortest 240,LakeMoorman,167.8371,3.6182,0.2302,0.2214
+new,356,LakeMoorman,LakeMoorman | shortest 120,163.4014,23.8368,13.9736,18.2219
+earlier against new,487,ArNet2,Lian,149.8696,4.2151,3.8569,3.8569
+earlier against new,479,v1.1,Lian,152.8495,3.8286,2.099,1.9116
+new,424,Zhou,Zhou | shortest 120,149.4355,13.1434,4.3932,3.6094
+new,411,Zhou | gap 120,Zhou,162.149,0.0821,0.0821,0.0821
+earlier against new,447,v2.1,TatenoGlass,159.7302,6.2743,1.588,1.5648
+new,275,Lian,Sarkar,159.6771,58.4142,23.0356,23.0852
+new,423,Zhou | shortest 90,Zhou,160.3574,6.8731,1.6972,1.6972
+new,318,TatenoGlass,TatenoGlass | time 1.10,157.5919,1.2359,1.1976,1.205
+new,341,LakeMoorman | gap 90,LakeMoorman,165.6373,0.042,0.042,0.042
+new,268,Sarkar,Lian,160.6518,15.6488,4.5366,4.5139
+new,264,TatenoGlass,Lian,175.7194,5.88,6.2075,6.2075
+new,273,LakeMoorman,Zhou,167.909,179.1054,122.2748,122.1905
+new,319,TatenoGlass | time 1.10,TatenoGlass,154.4199,107.6226,44.8424,40.5964
+new,336,Sarkar,Sarkar | time 1.10,152.2727,0.5408,0.5408,0.5408
+new,399,Lian | shortest 300,Lian,161.153,0.5856,0.5856,0.5856
+earlier against new,461,v2.2,Sarkar,148.9344,9.2201,3.6188,3.6188
+earlier against new,480,Lian,v2.0,161.2068,40.1858,24.9299,24.2797
+earlier against new,451,ArNet2,TatenoGlass,162.4782,15.6281,8.5198,7.9622
+new,331,Sarkar | shortest 300,Sarkar,158.8095,0.8628,0.8585,0.8585
+new,429,Zhou | shortest 180,Zhou,160.3207,4.5639,1.5929,1.5929
+new,371,LakeMoorman | time 1.10,LakeMoorman,85.1318,98.2774,22.7632,22.0415
+new,388,Lian,Lian | shortest 90,155.0458,121.6913,3.3019,3.172
+new,330,Sarkar,Sarkar | shortest 300,151.1003,10.1408,1.0842,0.7667
+new,290,TatenoGlass,TatenoGlass | gap 120,145.6665,1.329,1.3335,1.4651
+new,266,Sarkar,TatenoGlass,159.0526,5.9498,3.3583,3.3583
+earlier against new,485,v2.2,Lian,154.0668,7.1413,2.4318,2.3309
+new,262,TatenoGlass,Sarkar,161.6854,48.426,27.0571,27.22
+new,355,LakeMoorman | shortest 90,LakeMoorman,162.1843,3.5245,0.8844,0.8677
+earlier against new,468,LakeMoorman,v2.0,155.4713,90.6995,82.1158,82.1922
+new,372,LakeMoorman,LakeMoorman | time 1.25,149.5868,0.6856,0.9403,0.9922
+earlier against new,453,ArNetECG,TatenoGlass,161.9013,7.7363,3.6981,3.6981
+earlier against new,501,ArNetECG,Zhou,153.8518,4.5788,2.8873,2.8873
+earlier against new,458,Sarkar,v2.1,76.0874,52.2153,12.0392,12.0392
+new,409,Zhou | gap 90,Zhou,152.4194,0.2845,0.45,0.4415
+new,383,Lian | gap 300,Lian,159.6059,0.9382,0.9038,0.8571
+earlier against new,456,Sarkar,v2.0,150.2042,46.3267,12.6542,15.2264
+new,386,Lian,Lian | shortest 60,38.3882,27.8097,0.163,0.1271
+new,374,Lian,Lian | gap 90,45.0834,2.1595,0.4283,0.3523
+earlier against new,452,TatenoGlass,ArNetECG,151.2684,41.7519,27.1576,27.1576
+new,414,Zhou,Zhou | gap 240,148.1415,0.9332,0.9882,0.9882
+new,413,Zhou | gap 180,Zhou,160.7457,0.3021,0.4307,0.4283
+earlier against new,443,v1.1,TatenoGlass,162.9024,1.3698,0.9898,0.8644
+new,421,Zhou | shortest 60,Zhou,150.9993,6.0049,2.2905,2.2905
+new,339,Sarkar | time 1.25,Sarkar,165.1046,26.5609,11.6307,8.871
+new,278,Zhou,TatenoGlass,145.924,18.2132,10.4734,10.7622
+new,323,Sarkar | gap 120,Sarkar,153.185,0.7158,1.5924,1.5299
+new,335,Sarkar | time 0.90,Sarkar,158.8556,1.7674,1.7031,1.7031
+new,416,Zhou,Zhou | gap 300,156.8904,0.8233,0.9384,0.9384
+new,295,TatenoGlass | gap 240,TatenoGlass,165.4581,0.2061,0.2257,0.2639
+new,357,LakeMoorman | shortest 120,LakeMoorman,154.0653,2.3734,0.788,0.7427
+earlier against new,442,TatenoGlass,v1.1,166.228,41.0521,26.6557,27.1417
+new,301,TatenoGlass | shortest 60,TatenoGlass,155.2522,17.7719,5.9491,6.0019
+new,311,TatenoGlass | shortest 240,TatenoGlass,163.1914,12.1917,1.8811,1.9679
+new,296,TatenoGlass,TatenoGlass | gap 300,143.8016,0.5618,0.6122,0.6122
+new,358,LakeMoorman,LakeMoorman | shortest 150,152.6711,29.1788,12.8854,15.6247
+new,300,TatenoGlass,TatenoGlass | shortest 60,162.8587,24.9365,16.713,18.0753
+new,325,Sarkar | gap 240,Sarkar,152.9131,1.0873,1.7536,1.6257
+new,404,Lian,Lian | time 1.10,156.2544,0.655,0.6535,0.6535
+new,291,TatenoGlass | gap 120,TatenoGlass,162.2292,0.4431,0.5208,1.0432
+new,299,TatenoGlass | gap 600,TatenoGlass,161.737,0.1552,0.2542,0.2542
+new,324,Sarkar,Sarkar | gap 240,150.4094,1.3111,1.7863,1.7863
+new,315,TatenoGlass | time 0.80,TatenoGlass,147.0348,2.3899,2.0292,2.0901
+new,360,LakeMoorman,LakeMoorman | shortest 180,158.8466,18.5061,9.1441,10.6477
+new,376,Lian,Lian | gap 120,152.3469,9.1642,7.5451,7.5451
+new,334,Sarkar,Sarkar | time 0.90,150.7738,17.1837,4.9677,3.1042
+earlier against new,450,TatenoGlass,ArNet2,174.8662,102.522,39.0241,38.7401
+earlier against new,483,v2.1,Lian,153.9416,5.2833,2.3016,2.3016
+new,375,Lian | gap 90,Lian,157.0247,3.9071,2.3014,2.3052
+earlier against new,470,LakeMoorman,v2.1,157.8256,76.0832,79.5832,78.4766
+new,353,LakeMoorman | shortest 60,LakeMoorman,147.7259,2.2099,0.9005,0.9248
+new,293,TatenoGlass | gap 180,TatenoGlass,156.0861,0.1458,0.1559,0.233
+earlier against new,481,v2.0,Lian,151.1732,4.6149,2.6736,2.666
+new,381,Lian | gap 240,Lian,148.0654,1.0724,1.0342,0.9964
+new,402,Lian,Lian | time 0.90,157.4258,140.4873,18.6807,18.9903
+earlier against new,478,Lian,v1.1,165.4337,37.1906,23.8503,23.5115
+new,333,Sarkar | time 0.80,Sarkar,158.9691,0.9099,0.8269,0.8269
+earlier against new,494,Zhou,v2.1,162.9012,34.0351,18.4358,18.5924
+new,367,LakeMoorman | time 0.80,LakeMoorman,143.5336,5.2285,8.4184,4.4064
+new,393,Lian | shortest 150,Lian,147.0115,0.7547,0.7359,0.7359
+new,379,Lian | gap 180,Lian,153.9265,1.3906,1.2476,1.2599
+earlier against new,446,TatenoGlass,v2.1,158.2241,45.1849,31.1158,30.9887
+earlier against new,499,ArNet2,Zhou,151.0746,6.0917,3.801,3.8604
+new,434,Zhou,Zhou | time 0.80,162.5602,39.3033,20.9807,21.087
+earlier against new,495,v2.1,Zhou,148.2777,5.3571,1.6656,1.5318
+new,354,LakeMoorman,LakeMoorman | shortest 90,151.6056,39.9981,25.3705,29.7507
+new,342,LakeMoorman,LakeMoorman | gap 120,166.6751,0.4495,0.4691,0.4932
+new,309,TatenoGlass | shortest 180,TatenoGlass,167.1163,11.2665,2.3059,2.3059
+new,366,LakeMoorman,LakeMoorman | time 0.80,43.9071,41.6328,28.7108,27.7627
+new,307,TatenoGlass | shortest 150,TatenoGlass,157.474,16.4003,3.4349,3.4326
+earlier against new,498,Zhou,ArNet2,146.5672,66.9653,26.522,30.3648
+earlier against new,475,ArNet2,LakeMoorman,159.3171,4.7257,2.2283,2.2552
+new,426,Zhou,Zhou | shortest 150,150.7962,13.3455,4.0047,3.8455
+new,368,LakeMoorman,LakeMoorman | time 0.90,78.7679,68.4543,33.9872,32.0767
+earlier,1,v1.1,v2.1,48.79,6.6012,1.663,2.3576
+earlier,0,v1.1,v2.0,80.1451,11.5387,3.701,3.7137
+earlier,2,v1.1,v2.2,79.4159,16.9339,5.1144,4.688
+earlier,5,v2.0,v1.1,169.1998,2.5316,2.0543,2.3398
+earlier,4,v1.1,ArNetECG,150.6054,5.226,2.6359,2.6359
+earlier,3,v1.1,ArNet2,157.4077,7.2675,4.0988,4.0969
+earlier,8,v2.0,ArNet2,162.9781,7.037,2.3464,2.3535
+earlier,7,v2.0,v2.2,165.8741,32.7703,2.8441,2.6545
+earlier,10,v2.1,v1.1,158.4149,19.2517,3.6137,4.8085
+earlier,6,v2.0,v2.1,147.0816,69.7021,1.8651,2.0547
+earlier,11,v2.1,v2.0,39.6161,1.2179,0.3047,0.2852
+earlier,9,v2.0,ArNetECG,162.9078,9.7333,3.6722,3.6722
+earlier,13,v2.1,ArNet2,163.9716,5.8208,1.6672,1.6672
+earlier,14,v2.1,ArNetECG,161.5069,13.9719,2.8097,2.8097
+earlier,15,v2.2,v1.1,165.722,1.6399,0.9304,0.9311
+earlier,12,v2.1,v2.2,145.6915,56.4809,3.1512,3.176
+earlier,16,v2.2,v2.0,145.8485,2.7542,1.9005,2.0326
+earlier,17,v2.2,v2.1,34.6523,13.8964,1.0139,1.28
+earlier,20,ArNet2,v1.1,151.9794,3.7901,3.9054,3.9054
+earlier,19,v2.2,ArNetECG,151.8033,9.2993,2.8234,2.8234
+earlier,18,v2.2,ArNet2,156.3528,9.4101,2.1592,2.1592
+earlier,21,ArNet2,v2.0,156.796,36.6736,12.7741,12.2774
+earlier,23,ArNet2,v2.2,159.7787,20.0276,9.016,9.0536
+earlier,22,ArNet2,v2.1,169.8634,75.3957,20.534,20.7132
+earlier,24,ArNet2,ArNetECG,145.3679,5.6347,5.4359,5.4359
+earlier,26,ArNetECG,v2.0,122.1779,39.8358,10.7151,10.7151
+earlier,25,ArNetECG,v1.1,153.3903,28.275,10.717,10.717
+earlier,27,ArNetECG,v2.1,145.6567,42.4925,17.8924,17.8896
+earlier,30,v1.1,v1.2,37.9606,15.4316,0.1778,0.7314
+earlier,29,ArNetECG,ArNet2,156.432,14.9701,8.409,8.409
+earlier,31,v1.1,v1.3,81.541,14.2441,0.5467,1.3976
+earlier,28,ArNetECG,v2.2,155.2165,44.4826,15.201,15.201
+earlier,33,v1.1,v1.5,124.7156,41.7835,0.8351,1.3531
+earlier,32,v1.1,v1.4,149.7848,21.6411,2.916,3.1432
+earlier,35,v1.2,v1.1,36.6994,0.3769,0.0108,0.0054
+earlier,36,v1.2,v1.3,75.0247,6.4467,1.4179,1.6635
+earlier,37,v1.2,v1.4,87.0429,10.7679,0.3724,0.4212
+earlier,38,v1.2,v1.5,153.0176,0.7552,0.5458,0.5458
+earlier,40,v1.3,v1.1,43.3312,5.1938,0.4448,0.5352
+earlier,39,v1.2,v1.6,84.036,37.4854,0.279,0.6403
+earlier,34,v1.1,v1.6,151.2085,59.072,3.1642,2.7969
+earlier,43,v1.3,v1.5,164.0227,0.5517,0.5401,0.5264
+earlier,42,v1.3,v1.4,92.2132,22.6083,0.4097,0.7854
+earlier,41,v1.3,v1.2,135.9781,12.0658,1.6913,2.4285
+earlier,44,v1.3,v1.6,36.742,0.7583,0.0135,0.1342
+earlier,47,v1.4,v1.3,88.03,11.3734,1.0134,1.0181
+earlier,46,v1.4,v1.2,86.2763,35.3153,1.1844,2.851
+earlier,49,v1.4,v1.6,37.1546,14.9825,0.1823,0.4675
+earlier,45,v1.4,v1.1,164.7845,9.9833,2.1795,2.463
+earlier,51,v1.5,v1.2,35.0761,1.8274,0.375,0.375
+earlier,48,v1.4,v1.5,157.6592,12.5411,0.9663,0.9566
+earlier,52,v1.5,v1.3,44.2014,4.4377,0.4646,0.5658
+earlier,54,v1.5,v1.6,41.7061,3.2545,0.3288,0.2128
+earlier,50,v1.5,v1.1,168.1379,23.0599,3.2854,3.3651
+earlier,55,v1.6,v1.1,159.5869,5.1405,0.6712,0.9623
+earlier,57,v1.6,v1.3,52.2204,2.4523,0.1422,0.1677
+earlier,53,v1.5,v1.4,119.8361,35.9503,1.1656,3.2172
+earlier,56,v1.6,v1.2,166.9708,17.0434,0.6766,0.7995
+earlier,61,v1.1 gap 90,v1.1,41.8495,0.6609,0.0,0.0
+earlier,59,v1.6,v1.5,80.6896,8.7693,0.4135,1.3229
+earlier,67,v2.0 gap 90,v2.0,40.8629,0.6054,0.009,0.009
+earlier,71,v2.0 gap 300,v2.0,37.5414,0.6483,0.0509,0.0535
+earlier,74,v2.1,v2.1 gap 180,37.0497,0.3922,0.0,0.0
+earlier,76,v2.1,v2.1 gap 300,35.0851,0.8913,0.0271,0.0271
+earlier,97,v1.1 shortest 90,v1.1,45.5294,0.5997,0.0,0.0
+earlier,98,v1.1,v1.1 shortest 120,41.5008,0.3531,0.0,0.0
+earlier,99,v1.1 shortest 120,v1.1,39.6719,1.0641,0.0693,0.0693
+earlier,101,v1.1 shortest 180,v1.1,39.1776,0.6894,0.0,0.0
+earlier,58,v1.6,v1.4,147.5614,25.6913,0.2354,0.9464
+earlier,113,v2.1 shortest 180,v2.1,39.4655,1.6125,0.2224,0.2224
+earlier,111,v2.1 shortest 120,v2.1,128.9204,0.3835,0.3589,0.3589
+earlier,127,ArNetECG shortest 90,ArNetECG,161.4626,0.7722,0.8694,0.8694
+earlier,118,v2.2,v2.2 shortest 180,151.6401,29.8689,1.4269,0.2925
+earlier,132,ArNet2,ArNet2 threshold 0.20,160.7307,1.1363,1.4234,1.4234
+earlier,128,ArNetECG,ArNetECG shortest 120,145.1533,62.7547,1.5681,1.7627
+earlier,139,ArNet2 threshold 0.60,ArNet2,157.7681,16.5163,4.5177,4.5177
+earlier,143,ArNet2 threshold 0.80,ArNet2,154.7445,1.7148,2.5767,2.5767
+earlier,148,ArNetECG,ArNetECG threshold 0.40,82.1554,1.0642,0.9729,0.9729
+earlier,133,ArNet2 threshold 0.20,ArNet2,159.3466,23.5691,11.4448,9.6781
+earlier,147,ArNetECG threshold 0.30,ArNetECG,170.596,76.4203,11.5915,10.7311
+earlier,157,v1.1 gap 120,v1.1,40.9538,2.0104,0.0,0.0054
+earlier,160,v1.1,v1.1 gap 600,42.5401,1.0297,0.0,0.0
+earlier,165,v2.0 gap 240,v2.0,44.3039,0.7917,0.0766,0.0884
+earlier,166,v2.0,v2.0 gap 600,79.6022,0.5285,0.4757,0.4757
+earlier,171,v2.1 gap 240,v2.1,48.8588,0.6833,0.1189,0.1252
+earlier,152,ArNetECG,ArNetECG threshold 0.70,156.94,19.0252,4.0609,3.5243
+earlier,180,ArNet2,ArNet2 gap 120,114.8613,1.3856,1.2885,1.2885
+earlier,150,ArNetECG,ArNetECG threshold 0.60,157.2276,76.4573,13.3458,8.837
+earlier,203,v2.0 shortest 240,v2.0,48.8709,0.2436,0.2436,0.2436
+earlier,205,v2.0 shortest 300,v2.0,41.6487,0.171,0.0946,0.0946
+earlier,184,ArNet2,ArNet2 gap 600,150.2802,1.5422,1.4372,1.4372
+earlier,215,v2.2 shortest 60,v2.2,43.8732,2.7347,0.0,0.0
+earlier,194,v1.1,v1.1 shortest 240,152.8878,70.5439,0.3668,0.1179
+earlier,208,v2.1,v2.1 shortest 150,170.0658,10.7333,0.2059,0.1122
+earlier,218,v2.2,v2.2 shortest 240,163.6848,10.5123,0.1809,0.095
+earlier,225,ArNet2 shortest 150,ArNet2,144.293,0.4326,0.4318,0.4318
+earlier,224,ArNet2,ArNet2 shortest 150,159.8516,8.25,0.8477,0.6799
+earlier,222,ArNet2,ArNet2 shortest 60,156.9727,28.9997,2.5304,2.5113
+earlier,231,ArNetECG shortest 60,ArNetECG,161.9026,0.9425,1.171,1.171
+earlier,235,ArNetECG shortest 240,ArNetECG,157.2263,0.7672,0.9146,0.9146
+earlier,249,ArNet2 threshold 0.90,ArNet2,160.9642,2.1238,1.3038,1.3038
+earlier,252,ArNetECG,ArNetECG threshold 0.35,134.938,6.459,3.5217,3.5217
+earlier,255,ArNetECG threshold 0.45,ArNetECG,80.7117,1.3872,0.8908,0.8908
+earlier,261,ArNetECG threshold 0.90,ArNetECG,160.3985,1.3618,1.375,1.375
+earlier,254,ArNetECG,ArNetECG threshold 0.45,94.1794,42.637,0.4396,3.2467

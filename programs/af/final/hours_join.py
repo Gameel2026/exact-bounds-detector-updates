@@ -1,0 +1,5 @@
+import sys; sys.path.insert(0, "STUDY/af/final"); from hours import table; import pandas as pd; R = "STUDY/af/final/"
+d = pd.concat([pd.read_csv(R + f) for f in ("final_reserve_hours.csv", "hours_mid.csv", "hours_tail.csv")]).drop_duplicates(["pair", "kind", "n"]); d.to_csv(R + "hours_all.csv", index=False); print("cases", len(d), "verdict equal to full", d.same.sum()); table(d); a = d[d.kind == "added"]
+for c, e in a.groupby("cause"): print("  ", c, len(e), "% of full at 0, 10, 20 s", *[round(100 * e["partial%d" % x].sum() / e["full%d" % x].sum(), 1) for x in (0, 10, 20)])
+for v, e in a.groupby("verdict"): print("   verdict", {1: "accept", 2: "not accepted at 150", 3: "stop"}[v], len(e), "patients %.0f" % e.used.mean(), "partial h %.1f %.1f %.1f, full %.1f" % (e.partial0.mean(), e.partial10.mean(), e.partial20.mean(), e.full10.mean()))
+for x in a[a.cause == "release"].itertuples(): print("   %-5s to %-5s M %.2f verdict %d after %d patients | full %.1f h, partial %.1f / %.1f / %.1f h" % (x.old, x.new, x.M, x.verdict, x.used, x.full10, x.partial0, x.partial10, x.partial20))

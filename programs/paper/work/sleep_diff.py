@@ -1,0 +1,10 @@
+import sys, os, json, time, numpy as np; sys.dont_write_bytecode = True; W = "STUDY/paper/work/"; SE = "STUDY/second_event"; TAG = sys.argv[1]; os.chdir(SE); sys.path[:0] = [SE]; sys.argv = ["x", TAG]; import final as F; from final import measure, TRIPLES as T; np.seterr(all="ignore"); t = time.time()
+Z = np.load(f"{SE}/final_{TAG}_parts.npz"); X = Z["X"].astype(np.float32); h = Z["h"]; Y = np.load(W + f"sleep_{TAG}.npz"); inf = Y["no"] + Y["q"][..., None, None].astype(np.float32) * (Y["tr"] - Y["no"]); r = json.load(open(W + f"sleep_{TAG}_main.json")); ov = measure(X[452], h); r["share"] = [float(np.median(Y["q"])), *map(float, np.quantile(Y["q"], [.05, .95]))]; r["pairs"] = [len(ov), int((ov >= 1).sum()), int((ov < .8).sum()), int(((ov >= .8) & (ov < 1.6)).sum())]; r["differences_part"] = 100 * float(np.median(Y["rd"] / Y["n"]))
+N0, I = np.unique(np.r_[Z["old"].astype(str), Z["new"].astype(str)], return_inverse=True); I0, I1 = I[:len(ov)], I[len(ov):]; g = np.random.default_rng(158); B = []; r["versions"] = len(N0)
+for b in range(400 if TAG == "arousal" else 800):
+    ex = np.bincount(g.integers(0, 12, 12), minlength=12); rec = np.bincount(g.integers(0, 5, 5), minlength=5).astype(np.float32); ve = np.bincount(g.integers(0, len(N0), len(N0)), minlength=len(N0)); w = np.array([ex[list(q)].prod() for q in T])[:, None] * (ve[I0] * ve[I1])[None].astype(float)
+    if w.sum() == 0: continue
+    s = measure(X[232:452], h, rec); bd, gd = s >= 1 - 1e-6, s < .8 - 1e-6; row = []
+    for V in (X[12:232], inf, Y["tr"]): a = measure(V, h, rec) < .8 - 1e-6; row += [100 * (w * (a & bd)).sum() / max((w * bd).sum(), 1e-9), 100 * (w * (a & gd)).sum() / max((w * gd).sum(), 1e-9)]
+    B.append(row + [row[2] - row[0], row[3] - row[1], row[4] - row[0], row[5] - row[1]])
+B = np.array(B); q = np.nanpercentile(B, [2.5, 97.5], axis=0).T.round(2).tolist(); r["interval"] = q[:2]; r["interval_inferred"] = q[2:4]; r["interval_trusted"] = q[4:6]; r["differences"] = q[6:10]; json.dump(r, open(W + f"sleep_diff_{TAG}.json", "w"), indent=1); print(TAG, json.dumps(r), len(B), round(time.time() - t), "s")
